@@ -1,0 +1,38 @@
+## Interface: 11200
+## Author: 乌龟服-卡拉赞-亚服 妖姬变
+## Title: Cat Meow！One-Button Macros
+## Notes: Macro Extention
+## Title:|CFF33AAFF[Macros]|R |CFFc3a7e2Cat Meow！One-Button Macros|R
+## Notes: Druid One-Button Macros
+## X-Repple: Macros
+## Version: 3.0.1
+## SavedVariablesPerCharacter: MPPublicSaved
+## SavedVariablesPerCharacter: MPDruidCatSaved
+## SavedVariablesPerCharacter: MPDruidBearSaved
+## SavedVariablesPerCharacter: MPDruidBoomieSaved
+## SavedVariablesPerCharacter: MPDruidHealSaved
+## SavedVariablesPerCharacter: MPMultiTargetDotSaved
+
+CatLib.lua
+Expand\TWT.lua
+CatEvent.lua
+CatEvent-Druid.lua
+DruidCat.lua
+DruidHeal.lua
+DruidBear.lua
+DruidBoomie.lua
+MultiTargetDot.lua
+
+UI\CatUI-Monitor.lua
+UI\Settings-Menu.lua
+UI\Settings-DruidCat.lua
+UI\Settings-DruidBear.lua
+UI\Settings-DruidBoomie.lua
+UI\Settings-DruidHeal.lua
+UI\Settings-MultiTargetDot.lua
+UI\CatUI-Melee.lua
+UI\CatUIMiniButton.lua
+UI\Command.lua
+
+Bindings.xml
+

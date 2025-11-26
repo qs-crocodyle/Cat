@@ -1,0 +1,23 @@
+<Bindings>
+	<Binding name="Druid-Cat" header="CAT_PLUGINNAME">
+		MPCatCommand()
+	</Binding>
+	<Binding name="Druid-Cat Shred" header="CAT_PLUGINNAME">
+		MPCatShredCommand()
+	</Binding>
+	<Binding name="Druid-Bear" header="CAT_PLUGINNAME">
+		MPBearCommand()
+	</Binding>
+	<Binding name="Druid-Bear Single-target" header="CAT_PLUGINNAME">
+		MPBearOneCommand()
+	</Binding>
+	<Binding name="Druid-Boomkin" header="CAT_PLUGINNAME">
+		MPBoomieCommand()
+	</Binding>
+	<Binding name="Druid-Heal" header="CAT_PLUGINNAME">
+		MPDHealCommand()
+	</Binding>
+	<Binding name="Multi-target DOT(SuperWoW)" header="CAT_PLUGINNAME">
+		MPMDotCommand()
+	</Binding>
+</Bindings>
