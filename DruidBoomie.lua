@@ -243,12 +243,12 @@ function MPBoomie()
 
 	-- 日月蚀触发，优先
 
-	if MPBuff("日蚀") then
+	if MPBuff("Nature Eclipse") then
 		MPCastWrath() -- 愤怒
 		return
 	end
 
-	if MPBuff("月蚀") then
+	if MPBuff("Arcane Eclipse") then
 
 		-- 神像舞
 		if MPDruidBoomieSaved.Idol_Dance==1 then
@@ -268,19 +268,19 @@ function MPBoomie()
 	-- 不存在日月蚀
 
 	-- 免费 星火术
-	if MPBuff("Clearcasting") and MPBuff("Astral Boon") then
+	if MPBuff("Clearcasting") then
 		MPCastStarfire() -- 星火术
 		return
 	end
 
 	-- 优先最快 星火术
-	if MPBuff("Arcane Eclipse") and MPBuff("Astral Boon") then
+	if MPBuff("Nature's Grace") then
 		MPCastStarfire() -- 星火术
 		return
 	end
 
 	-- 昼至 -> 无法 月蚀
-	if MPBuffed("Natural Solstice") and (MPBuff("Astral Boon") or MPDruidBoomieSaved.EclipseSun==1) then
+	if MPBuffed("Natural Solstice") or (MPDruidBoomieSaved.EclipseSun==1) then
 		MPCastStarfire() -- 星火术
 		return
 	end
@@ -289,11 +289,6 @@ function MPBoomie()
 	if MPBuffed("Arcane Solstic") then
 		MPCastWrath() -- 愤怒
 		return
-	end
-
-	-- 月火术 -> 自然恩赐 -> 愤怒
-	if MPBuff("Natural Boon") then
-		MPCastWrath() -- 愤怒
 	end
 
 	-- 虫群 -> 万物平衡 -> 星火术
